@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>For Jayasri, from Ragul</title>
+<meta name="claude:search" content="An interactive, colourful apology letter website from Ragul to Jayasri. The reader opens a letter, reads poems in Tamil, Thanglish and English, and chooses how to reply. It has anime-style drawings of a couple.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--ink:#3b1550;--a:#ffd3e2;--b:#d9d0ff;--c:#c8f1ff;--d:#fff0b8;--card:#fffafd;--hot:#d92672;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:inherit;margin:0}
+body{font-family:'Baloo Thambi 2',system-ui,sans-serif;color:var(--ink);background:var(--a);text-align:center;font-size:1.1rem;line-height:1.6}
+section{padding:3rem 1.2rem;display:flex;flex-direction:column;align-items:center;gap:1rem}
+section:nth-of-type(2){background:var(--b)}section:nth-of-type(3){background:var(--c)}section:nth-of-type(4){background:var(--d)}section:nth-of-type(5){background:var(--a)}
+h1{font-size:clamp(2.4rem,11vw,4.5rem);line-height:1.15;color:var(--hot)}h2{font-size:1.8rem;line-height:1.3}
+.card{background:var(--card);border-radius:24px;padding:1.4rem;max-width:30rem;width:100%;box-shadow:0 8px 0 #d9267233}
+button{font:800 1.1rem 'Baloo Thambi 2',system-ui,sans-serif;border:0;border-radius:99px;padding:.7rem 1.5rem;background:var(--hot);color:#fff;cursor:pointer}
+button.alt{background:#6a46c9}
+svg{width:min(100%,320px);height:auto}
+.heart{position:fixed;top:100%;pointer-events:none;animation:up 7s linear forwards}
+@keyframes up{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){.heart{display:none}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--ink:#ffeaf5;--a:#3a1230;--b:#261a4a;--c:#0f2c3d;--d:#372a0e;--card:#1d1028;--hot:#e0357f}}
+:root[data-theme=dark]{color-scheme:dark;--ink:#ffeaf5;--a:#3a1230;--b:#261a4a;--c:#0f2c3d;--d:#372a0e;--card:#1d1028;--hot:#e0357f}
+.row{display:flex;gap:.4rem;flex-wrap:wrap;justify-content:center}.h{background:var(--card);font-size:1.8rem;padding:.4rem .7rem}
+.poem{cursor:pointer;min-height:6rem}.poem p{filter:blur(7px);transition:filter .8s}.poem.on p{filter:none}
+svg{animation:bob 3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){svg{animation:none}}
+</style>
+</head>
+<body>
+<section>
+<h1>Jayasri,<br>I’m sorry</h1>
+<svg viewBox="0 0 320 250" role="img" aria-label="Anime-style Ragul offering a flower to Jayasri">
+<path d="M45 250q35-110 110 0z" fill="#4f6fe0"/><path d="M175 250q55-120 110 0z" fill="#ff5c9a"/>
+<path d="M182 115q-8-75 48-75t50 80q8 55-10 70h-80q-14-30-8-75z" fill="#2b1638"/>
+<circle cx="100" cy="115" r="48" fill="#f2bc94"/><circle cx="230" cy="115" r="46" fill="#f8c9a6"/>
+<path d="M50 112q-5-70 55-65t47 65l-25-30-8 18-20-25-12 27-10-18z" fill="#23122e"/>
+<path d="M184 105q5-55 50-52t44 55q-45-5-60-32-8 22-34 29z" fill="#2b1638"/>
+<g fill="#2b1638"><ellipse cx="85" cy="120" rx="7" ry="10"/><ellipse cx="118" cy="120" rx="7" ry="10"/><ellipse cx="213" cy="120" rx="7" ry="10"/><ellipse cx="247" cy="120" rx="7" ry="10"/></g>
+<g fill="#fff"><circle cx="88" cy="116" r="3"/><circle cx="121" cy="116" r="3"/><circle cx="216" cy="116" r="3"/><circle cx="250" cy="116" r="3"/></g>
+<g fill="#ff6f91" opacity=".5"><circle cx="72" cy="137" r="8"/><circle cx="132" cy="137" r="8"/><circle cx="201" cy="137" r="8"/><circle cx="260" cy="137" r="8"/></g>
+<g fill="none" stroke="#8a2d3f" stroke-width="3" stroke-linecap="round"><path d="M94 142q8 5 16 0"/><path d="M222 140q8 8 16 0"/></g>
+<circle cx="230" cy="88" r="3" fill="#d92672"/>
+<path d="M140 205l20-35" stroke="#2f9e62" stroke-width="5"/><g fill="#ff3d6e"><circle cx="160" cy="162" r="11"/><circle cx="172" cy="170" r="10"/><circle cx="155" cy="174" r="10"/></g><circle cx="163" cy="170" r="6" fill="#ffd84d"/>
+</svg>
+<p>Oru nimisham mattum, ithai padi. Please.</p>
+<button id="open">Open my letter</button>
+</section>
+<div id="rest" hidden>
+<section>
+<h2>En manasula irukkurathu</h2>
+<div class="card"><p>Jayasri, naan thappu panniten. Excuse solla varala.</p><p>Unnai hurt pannathukku I’m truly sorry. Anju varusham nee en kooda irundha, I didn’t always show how much that meant.</p><p>Nee illama en naal romba empty-ah irukku. I love you, and I want to do better, not just say it.</p></div>
+</section>
+<section>
+<h2>Unakkaga kavithai</h2>
+<p>Card-a thodu, kavithai theriyum 💌</p>
+<div class="card poem" lang="ta" tabindex="0" role="button"><p>ஐந்து வருடம் என் அருகில்<br>அன்பாய் நின்றவள் நீ,<br>உன் மனம் நோகச் செய்தேன்,<br>மன்னிப்பாயா ஜெயஸ்ரீ?</p></div>
+<div class="card poem" tabindex="0" role="button"><p>Un sirippu dhaan en kaalai,<br>un pechu dhaan en maalai,<br>en thappu enakku puriyudhu,<br>un kovam kooda niyayam dhaan.</p></div>
+</section>
+<section>
+<h2>Anju varusham, anju sathiyam</h2>
+<p>Ovvoru heart-ayum thodu</p>
+<div class="row"><button class="h" aria-label="Promise 1" data-p="Naan un pechai muzhusa kepen.">🤍</button><button class="h" aria-label="Promise 2" data-p="Kovathula unnai kaayapaduthura maathiri pesa maaten.">🤍</button><button class="h" aria-label="Promise 3" data-p="Thappu pannina, udane othukkuven.">🤍</button><button class="h" aria-label="Promise 4" data-p="Unakkaga time othukkuven.">🤍</button><button class="h" aria-label="Promise 5" data-p="Your choices and your space, I’ll respect them.">🤍</button></div>
+<p class="card" id="promise" role="status">0 / 5</p>
+</section>
+<section>
+<h2>Oru last chance kudupiya?</h2>
+<p>Un badhil edhuva irundhalum, I’ll respect it.</p>
+<button data-r="Nandri, Jayasri. Ragul-ku oru message pannu, pesalam. ❤️">Seri, pesalam</button>
+<button class="alt" data-r="Seri. Take your time. No pressure at all.">Enakku time venum</button>
+<p class="card" id="reply" role="status" hidden></p>
+</section>
+</div>
+<script>
+function hearts(n){for(let i=0;i<n;i++){const h=document.createElement('span');h.className='heart';h.textContent=['💖','🌸','💜','✨'][i%4];h.style.left=Math.random()*95+'vw';h.style.animationDelay=Math.random()*2+'s';document.body.append(h);setTimeout(()=>h.remove(),10000)}}
+document.getElementById('open').onclick=()=>{const r=document.getElementById('rest');r.hidden=false;hearts(30);r.scrollIntoView({behavior:'smooth'})};
+document.querySelectorAll('[data-r]').forEach((b,i)=>b.onclick=()=>{const p=document.getElementById('reply');p.textContent=b.dataset.r;p.hidden=false;if(!i)hearts(40)});
+document.querySelectorAll('.poem').forEach(c=>{const f=()=>{c.classList.add('on');hearts(8)};c.onclick=f;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}}});
+let n=0;document.querySelectorAll('.h').forEach(h=>h.onclick=()=>{if(!h.dataset.done){h.dataset.done=1;h.textContent='💖';n++}document.getElementById('promise').textContent=h.dataset.p+' ('+n+' / 5)';hearts(n===5?40:4)});
+document.addEventListener('pointerdown',e=>{if(e.target.closest('button,.poem'))return;const x=document.createElement('span');x.className='heart';x.textContent='🌸';x.style.cssText='left:'+e.clientX+'px;top:'+e.clientY+'px';document.body.append(x);setTimeout(()=>x.remove(),7000)});
+</script>
+</body>
+</html>
